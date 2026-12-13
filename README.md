@@ -79,7 +79,6 @@ ftp 192.168.56.103
 ```
 
 ![Ataque de força bruta em FTP com Medusa](images/medusa-ftp.png)
-![Validação manual do login FTP](images/ftp-login-validado.png)
 
 ---
 
@@ -119,10 +118,6 @@ curl -i -L -b cookies.txt -d "username=admin&password=password&Login=Login" \
 ```
 
 **Resultado:** redirecionamento para `index.php`, com a mensagem `"You have logged in as 'admin'"` — confirmando que a credencial padrão (`admin`/`password`) é válida.
-
-![Tela de login do DVWA](images/dvwa-login.png)
-![Inspeção do formulário de login (DevTools)](images/dvwa-form-inspect.png)
-![Erro 302 no Medusa](images/medusa-dvwa-erro302.png)
 
 ---
 
@@ -166,7 +161,6 @@ smbclient -L //192.168.56.103 -U msfadmin
 # → lista de compartilhamentos (shares) retornada com sucesso
 ```
 
-![Password spraying via SMB com Medusa](images/medusa-smb-spray.png)
 ![Validação manual via smbclient](images/smbclient-validacao.png)
 
 ---
